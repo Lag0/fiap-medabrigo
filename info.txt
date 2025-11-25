@@ -1,0 +1,21 @@
+GLOBAL SOLUTION 2 - FIAP 2025
+
+Projeto: MedAbrigo - Sistema de Gestão de Medicamentos em Abrigos Emergenciais
+
+Nome: Bruno Reis Lago
+RM: 86810
+
+Link do Video Pitch:
+[INSERIR LINK DO VIDEO AQUI - YouTube, Google Drive ou Vimeo]
+
+---
+
+Descrição:
+Sistema para auxiliar na gestão de medicamentos em abrigos emergenciais
+durante desastres naturais, permitindo que usuários encontrem o abrigo
+mais proximo com os medicamentos que necessitam.
+
+Tecnologias:
+- Backend: Bun + Fastify + PostgreSQL + Drizzle ORM
+- Frontend: Next.js 15 + Tailwind CSS + Shadcn/UI
+- Documentação: Swagger (OpenAPI 3.0)
